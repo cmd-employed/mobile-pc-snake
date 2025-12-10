@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pink & White Snake — Friends Only</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app" aria-hidden="true">
+    <header class="topbar">
+      <div class="brand">Snake</div>
+      <div class="score" id="score">Score: 0</div>
+    </header>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" touch-action="none"></canvas>
+      <div class="overlay-message" id="msg">Swipe to start (mobile) or use WASD / Arrows</div>
+    </div>
+
+    <footer class="controls">
+      <button id="btnRestart" class="btn">Restart</button>
+      <button id="btnPause" class="btn">Pause</button>
+    </footer>
+  </main>
+
+  <!-- Fullscreen lock overlay: white so you can't see the game until unlocked -->
+  <div id="lockScreen" class="lockscreen" aria-hidden="false">
+    <div class="box" role="dialog" aria-modal="true" aria-labelledby="title">
+      <h1 id="title" class="title">Friends Only</h1>
+      <p class="subtitle">Enter password to play</p>
+
+      <form id="pwForm" autocomplete="off">
+        <input id="pwInput" name="password" type="password" inputmode="text"
+               placeholder="Password" aria-label="Password" required />
+        <div class="hint" id="pwHint">Hint: ask a friend</div>
+        <div class="actions">
+          <button type="submit" class="btn primary">Enter</button>
+        </div>
+      </form>
+
+      <div id="pwFeedback" class="feedback" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
