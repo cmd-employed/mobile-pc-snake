@@ -3,8 +3,8 @@
 // so only use this for casual "friends only" protection, not real security.
 
 // ---- CONFIG - change as you like ----
-const PASSWORD = "friends-only"; // <-- change the password here
-const PASSWORD_HINT = "Ask a friend for the code.";
+const PASSWORD = "xdpl123"; // <-- change the password here
+const PASSWORD_HINT = "just crack the password bro..";
 const CELL_COUNT = 18;     // grid dimension (square)
 const TICK_MS = 110;       // game speed (ms per tick)
 const START_LENGTH = 4;
@@ -150,7 +150,7 @@ function step() {
 function gameOver() {
   running = false;
   clearInterval(tickTimer);
-  msgEl.textContent = "Game Over — press Restart";
+  msgEl.textContent = "Game Over Christopher";
   // small flash
   canvas.animate([{ opacity: 1 }, { opacity: 0.5 }, { opacity: 1 }], { duration: 360 });
 }
